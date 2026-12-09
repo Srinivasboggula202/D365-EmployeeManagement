@@ -1,0 +1,11 @@
+function testWebResource(executionContext) {
+    var formContext = executionContext.getFormContext();
+ 
+    // Display alert
+    Xrm.Navigation.openAlertDialog({
+        text: "Hello! Your Dynamics 365 Web Resource is working successfully."
+    });
+ 
+    // Set a field value (optional)
+    // formContext.getAttribute("name").setValue("Test Account");
+}

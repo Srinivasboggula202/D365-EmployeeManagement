@@ -81,9 +81,11 @@
     </Publisher>
     <RootComponents>
       <RootComponent type="1" schemaName="ss_employee" behavior="0" />
+      <RootComponent type="61" schemaName="ss_testWebResource" behavior="0" />
       <RootComponent type="62" schemaName="ss_EmployeeManagementApp" behavior="0" />
       <RootComponent type="80" schemaName="ss_EmployeeManagementApp" behavior="0" />
       <RootComponent type="9" schemaName="ss_department" behavior="0" />
+      <RootComponent type="9" schemaName="ss_employeetype" behavior="0" />
     </RootComponents>
     <MissingDependencies>
       <MissingDependency>
