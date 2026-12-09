@@ -1,0 +1,46 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<savedqueries xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
+  <savedquery>
+    <IsCustomizable>1</IsCustomizable>
+    <CanBeDeleted>0</CanBeDeleted>
+    <isquickfindquery>0</isquickfindquery>
+    <isprivate>0</isprivate>
+    <isdefault>1</isdefault>
+    <savedqueryid>{73197a6d-fb7f-4fef-ba24-dc00af3051a1}</savedqueryid>
+    <layoutxml>
+      <grid name="resultset" jump="ss_newcolumn" select="1" icon="1" preview="1">
+        <row name="result" id="ss_employeeid">
+          <cell name="ss_newcolumn" width="149" />
+          <cell name="ss_empid" width="100" />
+          <cell name="ss_department" width="107" />
+          <cell name="ss_email" width="100" />
+          <cell name="ss_joiningdate" width="112" />
+          <cell name="ss_phonenumber" width="125" />
+        </row>
+      </grid>
+    </layoutxml>
+    <querytype>0</querytype>
+    <fetchxml>
+      <fetch version="1.0" mapping="logical">
+        <entity name="ss_employee">
+          <attribute name="ss_employeeid" />
+          <attribute name="ss_newcolumn" />
+          <attribute name="createdon" />
+          <order attribute="ss_newcolumn" descending="false" />
+          <filter type="and">
+            <condition attribute="statecode" operator="eq" value="0" />
+          </filter>
+          <attribute name="ss_empid" />
+          <attribute name="ss_department" />
+          <attribute name="ss_email" />
+          <attribute name="ss_joiningdate" />
+          <attribute name="ss_phonenumber" />
+        </entity>
+      </fetch>
+    </fetchxml>
+    <IntroducedVersion>1.0</IntroducedVersion>
+    <LocalizedNames>
+      <LocalizedName description="Active Employees" languagecode="1033" />
+    </LocalizedNames>
+  </savedquery>
+</savedqueries>
